@@ -1,0 +1,9 @@
+# Synthetic QNX buildfile-like test data authored for this project; not copied from a QNX sample.
+# Invented command tokens below are placeholders only and are not runnable QNX programs.
+[image=0x10000]
+[virtual=fixture_cpu,elf] .boot = {
+    startup_probe_placeholder
+}
+[+script] .script = {
+    print_fixture_placeholder
+}

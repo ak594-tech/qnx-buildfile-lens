@@ -1,0 +1,3 @@
+# Synthetic negative fixture authored for regression tests; tokens are invented, not copied from a QNX sample.
+[uid = 2] [gid=3] sample_payload.bin
+[virtual=fixture_cpu,elf] .boot = { inline_payload_placeholder

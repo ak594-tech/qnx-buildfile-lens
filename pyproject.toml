@@ -1,0 +1,9 @@
+[project]
+name = "qnx-buildfile-lens"
+version = "0.1.0"
+description = "Conservative static checks for documented QNX SDP 8.0 buildfile text"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+qnx-buildfile-lens = "qnx_buildfile_lens.cli:main"

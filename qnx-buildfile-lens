@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""Run the QNX Buildfile Lens CLI from a source checkout."""
+
+from qnx_buildfile_lens.cli import main
+
+raise SystemExit(main())
